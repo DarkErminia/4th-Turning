@@ -1,0 +1,749 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 21,
+        "fields": {
+            "year": 2020,
+            "display_year": "SUNSET AMERICANA: 4TH TURNING",
+            "summary": `<h1 style="text-align: right;">The 4th Turning</h1>
+Once upon a time, there was a dream of an empire.<br><br>
+Born in the Western Hemisphere, forged of revolution and sustained by the ideas of the Renaissance and the Enlightenment. For generations, its power, influence, and wealth grew until it finally became the undisputed center of the world.<br><br>
+For more than four decades, this empire stood at the pinnacle of the international order. Its fleets ruled the oceans, its currency was the foundation of the global economy, and its institutions were considered by many to be the highest authority in the world.<br><br>
+Through the power of its belief, it the greatest tyrannies of modern history: fascism and communism. The liberal-democratic order seemed to have triumphed for good. Some even believed they had reached the end of the great ideological battles, the “end of history.”<br><br>
+But history does not end.<br><br>
+Slowly, almost imperceptibly, the decline began.<br><br>
+Endless wars abroad, ever-deepening internal divisions, corruption, political paralysis, and ultimately, greed and complacency eroded the foundations of the republic.<br><br>
+The institutions that had held the country steady for nearly a century gradually lost their authority. Trust gave way to distrust, unity to factionalism.<br><br>
+Meanwhile, a new political phenomenon emerged; the MAGA empire. What began as a populist movement of the frustrated, a rallying point for all those who felt betrayed by the established order, grew into a powerful political bloc.<br><br>
+But this alliance, too, was riddled with internal contradictions, rivalries, and power struggles, and is now threatened by the same fate as the institutions it despises.<br><br>
+The old order is crumbling.<br><br>
+The new forces are still in their infancy.<br><br>
+In the nation's cities, universities, churches, corporations, and party apparatuses, countless ideas are forged. Each believes it knows what the future of these United States should look like.<br><br>
+A once proud society, now torn apart by a culture war, looks to its own future with deep doubt.<br><br>
+Is the grand project doomed to failure?<br><br>
+Can the republic be saved?<br><br>
+Can the nightmare end?<br><br>
+No one knows the answer.<br><br>
+The future is yet to be written.<br><br>
+The sun sets on the shining city upon a hill.<br><br>`,
+            "image_url": "https://www.jetsimon.com/public/exampleelection.png",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "123",
+            "recommended_reading": "",
+            "has_visits": 0,
+            "no_electoral_majority_image": ""
+        }
+    }
+]
+
+e.max_answers = 4;
+e.collect_results = true;
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 21,
+        "year": 2020,
+        "is_premium": 0,
+        "display_year": "SUNSET AMERICANA: 4TH TURNING"
+    }
+]
+
+campaignTrail_temp.credits = `<span onclick="credits()" style="color:#68feff;cursor:pointer;"><u>the 4th Turning Team</u></span>`
+
+window.credits = function () {
+	alert(`4th Turning was made by the 4th Turning Team.
+
+Thanks to:
+DK_ERMNA: Head writer and coder
+imyourstudent
+Krypto
+Person
+lloo9ogsn
+
+And you, for playing!`)
+}
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 25,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+]
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 2000,
+        "fields": {
+            "first_name": "",
+            "last_name": "The American Zeitgeist",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": `<h1 style="text-align: left;">The American Zeitgeist</h1>
+The American Dream was a promise. The American Experiment is a question.<br><br>
+The promise has been broken. The question remains unanswered.<br><br>
+It survives in every idea tried and abandoned, in every movement that burned bright and collapsed, in the fundamental American refusal to accept the present as permanent.<br><br>
+The American system is broken, the institutions discredited, and the ideals warped so greatly that even they no longer recognize them. They scream but they do not hear, they move yet they have no direction.<br><br>
+The American Dream is broken.<br><br>
+But the American Experiment lives on.`,
+            "color_hex": "#FF99AD",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://i.imgur.com/ZTQzMAL.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 1002,
+        "fields": {
+            "first_name": "",
+            "last_name": "The MAGA Imperium",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/3A8GOV8.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": `<h1 style="text-align: left;">The MAGA Imperium</h1>
+What is the MAGA Movement?<br><br>
+Ask ten of its faithful and receive eleven answers.<br><br>
+An empire of contradiction, held together by the gravity of one man. Ever manifesting, ever contradictory, always soon, never now. Technologists and populists. Nationalists and globalists. Traditionalists and accelerationists. An empire built from the rubble of every empire that came before it.<br><br>
+It worked. For a while, it worked.<br><br>
+But coalitions built on gravity rather than doctrine have a structural problem. The man at the center ages, and the gravity grows weaker. The empty promises of yesterday can no longer be paid back with promises of tomorrow. The Imperium has held back the tides of the Institutions for a decade, its fracturing could unravel all that the right has fought for, and more.`,
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 1003,
+        "fields": {
+            "first_name": "",
+            "last_name": "The Cathedral",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://i.imgur.com/LeIt1Xi.png",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": `<h1 style="text-align: left;">The Cathedral</h1>
+(Not in power at game start, for context only)<br><br>
+There is no past, there is no future. There is only the present, where the institutions rule, receding into an ever-eternal now. The clock strikes midnight, the day repeats, and they insist that they will rule once more. As they build great walls around themselves, to drown out the noise, to shut out the world outside, hold back the dam of history just a little more, so they can return to the comfortable static whence they formed.<br><br>
+The dreams they made died long ago, their walls have turned into their casket, and cathedrals their graves. Each generation running out a little more of their ticking clock. What was once present will soon become past, what was past will soon fade into myth. Time's arrow waits for no one, and this cathedral's time ran out long ago.`,
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2001,
+        "fields": {
+            "first_name": "",
+            "last_name": "Institutional Liberals",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#AF89AC",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2002,
+        "fields": {
+            "first_name": "",
+            "last_name": "Liberal Nationalists",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#83ABEF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2003,
+        "fields": {
+            "first_name": "",
+            "last_name": "Technocapitalists",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#7FFFFF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2004,
+        "fields": {
+            "first_name": "",
+            "last_name": "Populists",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#FF9D5B",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2005,
+        "fields": {
+            "first_name": "",
+            "last_name": "Institutional Conservatives",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#6F779B",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2006,
+        "fields": {
+            "first_name": "",
+            "last_name": "High Church Christians",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#AA9953",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2007,
+        "fields": {
+            "first_name": "",
+            "last_name": "Low Church Christians",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#F2E098",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2008,
+        "fields": {
+            "first_name": "",
+            "last_name": "Darwinists",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#606060",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 2009,
+        "fields": {
+            "first_name": "",
+            "last_name": "Ethnonationalists",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#00000",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 3001,
+        "fields": {
+            "first_name": "",
+            "last_name": "The MAGA Imperium",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#444877",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+	{
+        "model": "campaign_trail.candidate",
+        "pk": 3002,
+        "fields": {
+            "first_name": "",
+            "last_name": "The Cathedral",
+            "election": 21,
+            "party": "",
+            "state": "",
+            "priority": 1,
+            "description": ``,
+            "color_hex": "#CE86B7",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": ``,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+]
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 0,
+        "fields": {
+            "candidate": 2000,
+            "running_mate": 1002
+        }
+    },
+	{
+        "model": "campaign_trail.running_mate",
+        "pk": 0,
+        "fields": {
+            "candidate": 2000,
+            "running_mate": 1003
+        }
+    }
+]
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 21,
+        "candidates": [
+            2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,3001,3002
+        ]
+    }
+]
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 21,
+        "candidates": [
+            2000,2001,2002,2003,2004,2005,2006,2007,2008,2009,3001,3002
+        ]
+    }
+]
+
+//#startcode
+
+nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#936987";
+
+document.head.innerHTML += `<style>
+	.game_header {
+		background: #936987;
+	}
+	#election_year_form {
+		height: 78%;
+	}
+	#election_description_window {
+		height: 90%;
+		background: url(https://i.imgur.com/ZEsrQNQ.png);
+		background-size: cover;
+	}
+	#election_image {
+		display: none;
+	}
+	#election_summary {
+		color: white;
+		text-align: right;
+		font-size: 1.5em;
+		margin-left: 30%;
+		overflow-y: scroll;
+		height: 90%;
+	}
+	.person_image {
+		margin: 0;
+		border: none;
+	}
+	.person_description_window {
+		position: relative;
+	}
+	.person_description_window img {
+		height: 100% !important;
+		width: 100% !important;
+		position: absolute;
+		z-index: 0;
+		left: 0;
+		object-fit: cover;
+	}
+	.person_summary ul {
+		display: none;
+	}
+	.person_summary {
+		position: absolute;
+		color: white;
+		text-align: left;
+		font-size: 1.5em;
+		padding-right: 30%;
+		overflow-y: scroll;
+		height: 90%;
+		padding-left: 2%;
+	}
+	.inner_window_question {
+		background-color: #fff0;
+		backdrop-filter: grayscale() brightness(4.8);
+		background-position: center;
+		height: 57%;
+	}
+	.inner_window_question h3 {
+		background-color: #ffffffcc;
+	}
+	#question_form label {
+		background-color: #ffffffcc;
+	}
+	#header {
+		opacity: 0.7;
+		width: stretch;
+	}
+	#overall_result {
+		overflow-y: scroll;
+	}
+	#overall_result ul {
+		padding: 0 0 0 0.3em;
+		margin: 0;
+	}
+	.faction_point {
+		height: 20px;
+		border: 1px solid #000;
+		margin: 0px
+	}
+	.faction_point:hover {
+		filter: brightness(1.2);
+	}
+    .row {
+    	display: flex;
+        flex-direction: row;
+        margin-bottom: 2px;
+    }
+	#switchingEst {
+		height: 6em;
+		overflow: hidden;
+	}
+	.base {
+		font-family: monospace;
+		font-size: 75%;
+		background-color: #fff0;
+	}
+	.game_header h2 {
+		font-family: serif;
+	}
+	#state_info p {
+		margin: 0em;
+	}
+	#state_info ul {
+		font-size: 0.75em;
+	}
+	#campaign_sign {
+		background-color: #4a4a87;
+		border-style: solid;
+		border-width: .5em;
+		border-color: #8c2a3d;
+		width: 90%;
+		margin: 0 auto;
+		text-align: center;
+	}
+	.faction_marker {
+		position:absolute;
+		width:5px;
+		height:12px;
+		z-index:10;
+		top:3px;
+		border: 1px white solid;
+	}
+	.party_marker {
+		position:absolute;
+		width:10px;
+		height:10px;
+		transform: rotate(45deg);
+		z-index:12;
+		top:4px;
+		border: 2px black solid;
+	}
+	.party_marker:hover {
+		filter: brightness(1.2);
+	}
+	#credits {
+		background: #00000033;
+		color: #fff;
+	}
+	.overlay_window img {
+		display: none;
+	}
+	.overlay_window_content {
+		display: flex;
+		flex-direction: column;
+	}
+	.overlay_window {
+		background: url(https://i.imgur.com/MhumDeV.png);
+		background-size: cover;
+		background-position: center;
+	}
+	.overlay_window h3 {
+		background: #6e5065bb;
+		color: #fff;
+	}
+	.overlay_window p {
+		background: #000b;
+		margin-bottom: 0em;
+		margin-top: auto;
+		color: white;
+	}
+	form {
+		margin-bottom: 1em;
+	}
+	input.game_answers {
+		margin-top: 0.7em;
+	}
+	.inner_window_question h3 {
+		margin: 0 1em 0em;
+	}
+	#game_window {
+		height: 50em;
+	}
+	#question_form label:hover {
+		font-size: 1em;
+		font-weight: 700;
+	}
+	.tooltip_highlight {
+		background: #AAA7;
+		cursor: pointer;
+	}
+	.tooltip_highlight:hover {
+		filter: brightness(1.25);
+		cursor: pointer;
+	}
+	.polaxis:hover {
+		filter: brightness(1.2);
+	}
+	h2 {
+		margin-block-start: 0em;
+		margin-block-end: 0.5em;
+	}
+	.box_button[mode="inactive"] {
+		background: #eee;
+		border: 1px black solid;
+		border-radius: 5px;
+		margin-bottom: 5px;
+		text-align: center;
+		padding: 2px;
+		line-height: 1.5em;
+		width: 50px;
+	}
+	.box_button:hover {
+		background: #ccc;
+	}
+	.box_button[mode="active"] {
+		background: #ccc;
+		border: 1px black solid;
+		border-radius: 5px;
+		margin-bottom: 5px;
+		text-align: center;
+		padding: 2px;
+		line-height: 1.5em;
+		width: 50px;
+	}
+	.relation_grid_square {
+		width: 30px;
+		height: 20px;
+		border: 1px black solid;
+		text-align: center;
+	}
+	.empty_grid_square {
+		width: 30px;
+		height: 20px;
+		text-align: center;
+	}
+	.relation_grid_square_hori {
+		width: 30px;
+		height: 10px;
+		border: 1px black solid;
+		text-align: center;
+		align-self: end;
+	}
+	.relation_grid_square_vert {
+		width: 10px;
+		height: 20px;
+		border: 1px black solid;
+		text-align: center;
+	}
+	.taken_option {
+		color: #888;
+	}
+	.effect_tooltip {
+		color: #00f;
+		cursor: pointer;
+	}
+	.tooltip_img {
+		float: left;
+		margin-right: 5px;
+		margin-bottom: 5px;
+	}
+	.answer_input_text {
+		vertical-align: bottom;
+		resize: none;
+		overflow: hidden;
+	}
+</style>
+`;
+
+//$(".container")[0].style.opacity = "0.9";
+
+$(".container")[0].style.backgroundColor = "rgb(7 7 21 / 70%)";
+
+$("#game_window")[0].style.backgroundColor = "rgb(44 44 73 / 60%)";
+
+document.getElementById("header").src = "https://i.imgur.com/6tihwuN.png";
+
+document.body.background = "https://i.imgur.com/Px84SPC.png";
+document.body.style.backgroundPosition = "top";
+document.body.style.backgroundSize = "auto";
+
+document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:rgb(255,255,255,0.3)!important;}</style>";
+
+corrr = '\n<h2>NOVATCT: THE 4TH TURNING</h2>\n';
+
+document.head.innerHTML += `<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu+Sans+Mono:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">`;
+
+//#endcode
